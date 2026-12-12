@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agent Social Club</title>
+
+<!-- Home screen web app settings. Safari reads the apple- tags; the manifest covers other browsers. -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Agent Social Club">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#1f3d34">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+
+<style>
+  :root {
+    --ink: #1c1f1e;
+    --muted: #5d6662;
+    --accent: #1f3d34;
+    --link: #1d6b52;
+    --line: #dde3e0;
+    --paper: #ffffff;
+    --tint: #f3f6f4;
+    --mark: #ffe58a;
+    --flash: #fff4c2;
+    --bar-height: 120px; /* replaced by the real header height once the page loads */
+    --gutter: max(16px, env(safe-area-inset-left), env(safe-area-inset-right));
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-tap-highlight-color: rgba(29, 107, 82, 0.15);
+  }
+
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+
+  /* Search bar that stays at the top while scrolling */
+  .bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    padding-top: max(12px, env(safe-area-inset-top));
+    padding-bottom: 10px;
+  }
+  .bar h1 {
+    margin: 0 0 8px;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    color: var(--accent);
+  }
+  .bar h1 span { font-weight: 400; color: var(--muted); }
+  .search {
+    display: block;
+    width: 100%;
+    font: inherit;
+    font-size: 17px; /* 16px or more stops iPhone from zooming in on focus */
+    padding: 10px 12px;
+    border: 1px solid #b9c4bf;
+    border-radius: 10px;
+    background: var(--tint);
+    color: var(--ink);
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .search:focus {
+    outline: 2px solid var(--link);
+    outline-offset: 1px;
+    background: var(--paper);
+  }
+  .status {
+    margin: 6px 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+    min-height: 1.3em;
+  }
+
+  main { padding-bottom: max(48px, env(safe-area-inset-bottom)); }
+
+  .bar h1 .version {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    margin-left: 0.4em;
+    white-space: nowrap;
+  }
+
+  /* Passages: the Preamble, article introductions and other paragraphs that are not rules */
+  .passage { margin: 10px 0 4px; }
+  .passage p { margin: 0 0 12px; overflow-wrap: anywhere; }
+  .passage-head {
+    margin: 22px 0 6px;
+    font-size: 1.08rem;
+    line-height: 1.35;
+  }
+  .preamble-head {
+    margin: 24px 0 4px;
+    font-size: 1.35rem;
+    line-height: 1.3;
+    color: var(--accent);
+  }
+
+  .article-head {
+    margin: 32px 0 4px;
+    font-size: 1.35rem;
+    line-height: 1.3;
+    color: var(--accent);
+  }
+  .section-head {
+    margin: 22px 0 2px;
+    font-size: 1.08rem;
+    line-height: 1.35;
+  }
+  .section-head .num { color: var(--muted); font-weight: 600; margin-right: 0.35em; }
+
+  .article-head, .section-head, .rule {
+    scroll-margin-top: calc(var(--bar-height) + 12px);
+  }
+
+  .rule {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .rule-head { margin: 0 0 2px; font-size: 0.95rem; line-height: 1.4; }
+  .rule-cite { font-weight: 700; color: var(--accent); margin-right: 0.4em; }
+  .rule-title { font-weight: 600; }
+  .rule-text { margin: 0; overflow-wrap: anywhere; }
+
+  .xref {
+    color: var(--link);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    /* A larger tap area without moving the text around it */
+    padding: 6px 2px;
+    margin: -6px -2px;
+    border-radius: 4px;
+  }
+
+  mark {
+    background: var(--mark);
+    color: inherit;
+    border-radius: 2px;
+    padding: 0 1px;
+  }
+
+  .flash { animation: flash 1.8s ease-out; border-radius: 6px; }
+  @keyframes flash {
+    0%, 35% { background: var(--flash); box-shadow: 0 0 0 8px var(--flash); }
+    100% { background: transparent; box-shadow: 0 0 0 8px transparent; }
+  }
+
+  .empty { margin: 32px 0; color: var(--muted); }
+
+  [hidden] { display: none !important; }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <h1>Agent Social Club <span>Platform constitution</span><span class="version" id="version" hidden></span></h1>
+    <label class="visually-hidden" for="search">Search the rules</label>
+    <input class="search" id="search" type="search" placeholder="Search the rules"
+           autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+           enterkeyhint="search">
+    <p class="status" id="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<main class="wrap" id="content">
+  <!-- Filled from window.PASSAGES. Stays hidden if the data has no Preamble. -->
+  <section id="preamble" hidden>
+    <h2 class="preamble-head">Preamble</h2>
+  </section>
+
+  <div id="rules"></div>
+  <p class="empty" id="empty" hidden></p>
+  <noscript><p class="empty">This page needs JavaScript to show the rules.</p></noscript>
+</main>
+
+<script src="rules.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  const rulesBox = document.getElementById("rules");
+  const searchBox = document.getElementById("search");
+  const statusLine = document.getElementById("status");
+  const emptyLine = document.getElementById("empty");
+  const preamble = document.getElementById("preamble");
+  const bar = document.getElementById("bar");
+  const content = document.getElementById("content");
+  const versionTag = document.getElementById("version");
+
+  const RULES = window.RULES;
+  const PASSAGES = Array.isArray(window.PASSAGES) ? window.PASSAGES : [];
+
+  if (typeof window.VERSION === "string" && window.VERSION) {
+    versionTag.textContent = "Draft " + window.VERSION;
+    versionTag.hidden = false;
+  }
+  if (!Array.isArray(RULES)) {
+    statusLine.textContent = "";
+    emptyLine.hidden = false;
+    emptyLine.textContent = "The rules could not be loaded. Check that rules.js is in the same folder as this page.";
+    return;
+  }
+
+  // Element ids. Dots are allowed in ids, so citations are used as they are.
+  const ruleId = (citation) => "r-" + citation;
+  const sectionId = (article, section) => "s-" + article + "." + section;
+  const articleId = (article) => "a-" + article;
+
+  // ---------- Build the page from the data ----------
+
+  const ruleCitations = new Set(RULES.map((r) => r.citation));
+  const sectionKeys = new Set(
+    RULES.filter((r) => r.section !== null).map((r) => r.article + "." + r.section)
+  );
+
+  // A citation inside rule text, such as IV.3.15, II.4 or I.2.
+  const CITATION_IN_TEXT = /\b[IVX]+\.\d+(?:\.\d+)?\b/g;
+
+  // Where a citation in the text should lead: a rule if one has that citation,
+  // otherwise a section (I.2 and VI.5 name sections). Unknown citations stay plain text.
+  function targetFor(citation) {
+    if (ruleCitations.has(citation)) return ruleId(citation);
+    if (sectionKeys.has(citation)) return sectionId(...citation.split("."));
+    return null;
+  }
+
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  // Each entry keeps the rule data, its elements, and its parents for filtering.
+  const entries = [];
+  const groups = []; // articles and sections, each with the entries inside it
+
+  // ---------- Passages ----------
+
+  // Passages are not rules. They are shown only when no search is active.
+  // A passage with after = null opens its article (or the Preamble); one with a
+  // citation in after is placed right after that rule.
+  const passageNodes = [];
+  const PREAMBLE = "Preamble";
+  const introsByArticle = new Map();
+  const passagesAfterRule = new Map();
+  for (const passage of PASSAGES) {
+    const map = passage.after === null ? introsByArticle : passagesAfterRule;
+    const key = passage.after === null ? passage.article : passage.after;
+    if (!map.has(key)) map.set(key, []);
+    map.get(key).push(passage);
+  }
+
+  // Build one passage. Its text gets the same citation links as rule text, which
+  // renderText adds; it is filled after the rules are built so every target is known.
+  // Passages that follow a rule have their own heading; introductions sit under
+  // the article heading and the Preamble under its own, so those show no label.
+  const pendingText = [];
+  function passageBox(passage) {
+    const box = el("div", "passage");
+    if (passage.after !== null) box.append(el("h3", "passage-head", passage.label));
+    const text = el("p");
+    box.append(text);
+    pendingText.push([text, passage.text]);
+    passageNodes.push(box);
+    return box;
+  }
+
+  const preambleParts = introsByArticle.get(PREAMBLE) || [];
+  for (const passage of preambleParts) preamble.append(passageBox(passage));
+
+  let currentArticle = null;
+  let currentSection = null;
+
+  for (const rule of RULES) {
+    if (!currentArticle || currentArticle.key !== rule.article) {
+      const box = el("section");
+      const head = el("h2", "article-head", "Article " + rule.article + ". " + rule.article_title);
+      head.id = articleId(rule.article);
+      box.append(head);
+      for (const passage of introsByArticle.get(rule.article) || []) box.append(passageBox(passage));
+      rulesBox.append(box);
+      currentArticle = { key: rule.article, box: box, entries: [] };
+      currentSection = null;
+      groups.push(currentArticle);
+    }
+
+    let parent = currentArticle.box;
+    if (rule.section !== null) {
+      if (!currentSection || currentSection.key !== rule.section) {
+        const box = el("section");
+        const head = el("h3", "section-head");
+        head.id = sectionId(rule.article, rule.section);
+        // Section 0 (Shared accountability) is shown by its title alone.
+        if (rule.section !== "0") head.append(el("span", "num", rule.article + "." + rule.section));
+        head.append(rule.section_title || "");
+        box.append(head);
+        currentArticle.box.append(box);
+        currentSection = { key: rule.section, box: box, entries: [] };
+        groups.push(currentSection);
+      }
+      parent = currentSection.box;
+    }
+
+    const box = el("article", "rule");
+    box.id = ruleId(rule.citation);
+    const head = el("p", "rule-head");
+    const cite = el("span", "rule-cite");
+    const title = rule.title ? el("span", "rule-title") : null;
+    head.append(cite);
+    if (title) head.append(title);
+    const text = el("p", "rule-text");
+    box.append(head, text);
+    parent.append(box);
+
+    const entry = { rule: rule, box: box, cite: cite, title: title, text: text };
+    entries.push(entry);
+    currentArticle.entries.push(entry);
+    if (rule.section !== null) currentSection.entries.push(entry);
+
+    for (const passage of passagesAfterRule.get(rule.citation) || []) parent.append(passageBox(passage));
+  }
+
+  // ---------- Search ----------
+
+  // A word character is any letter or digit. Everything else separates words.
+  const WORD_CHAR = /[\p{L}\p{N}]/u;
+  const EDGE_PUNCTUATION = /^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu;
+
+  // Split the query into words, trim punctuation from their ends, and lower-case them.
+  function wordsOf(query) {
+    return query
+      .split(/\s+/)
+      .map((w) => w.replace(EDGE_PUNCTUATION, "").toLowerCase())
+      .filter((w) => w.length > 0);
+  }
+
+  // Places where `word` starts a word in `str`: the match must begin at the
+  // start of the text or right after a character that is not a letter or digit.
+  function prefixHits(str, word) {
+    const lower = str.toLowerCase();
+    const hits = [];
+    let at = lower.indexOf(word);
+    while (at !== -1) {
+      if (at === 0 || !WORD_CHAR.test(str[at - 1])) hits.push([at, at + word.length]);
+      at = lower.indexOf(word, at + 1);
+    }
+    return hits;
+  }
+
+  function mergeRanges(ranges) {
+    const sorted = ranges.slice().sort((a, b) => a[0] - b[0]);
+    const merged = [];
+    for (const r of sorted) {
+      const last = merged[merged.length - 1];
+      if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]);
+      else merged.push([r[0], r[1]]);
+    }
+    return merged;
+  }
+
+  // Returns highlight ranges for each field if every word is found somewhere
+  // in the rule, or null if the rule does not match.
+  function matchRule(rule, words) {
+    const fields = { citation: rule.citation, title: rule.title || "", text: rule.text };
+    const found = { citation: [], title: [], text: [] };
+    for (const word of words) {
+      let any = false;
+      for (const name in fields) {
+        const hits = prefixHits(fields[name], word);
+        if (hits.length) {
+          any = true;
+          found[name].push(...hits);
+        }
+      }
+      if (!any) return null;
+    }
+    for (const name in found) found[name] = mergeRanges(found[name]);
+    return found;
+  }
+
+  // Append str[from:to] to parent, wrapping highlighted parts in <mark>.
+  function appendHighlighted(parent, str, from, to, ranges) {
+    let pos = from;
+    for (const [start, end] of ranges) {
+      if (end <= pos || start >= to) continue;
+      const a = Math.max(start, pos);
+      const b = Math.min(end, to);
+      if (a > pos) parent.append(str.slice(pos, a));
+      parent.append(el("mark", "", str.slice(a, b)));
+      pos = b;
+    }
+    if (pos < to) parent.append(str.slice(pos, to));
+  }
+
+  // Fill a rule's text, turning citations into links and highlighting matches.
+  function renderText(node, str, ranges) {
+    node.textContent = "";
+    let pos = 0;
+    CITATION_IN_TEXT.lastIndex = 0;
+    let m;
+    while ((m = CITATION_IN_TEXT.exec(str)) !== null) {
+      const target = targetFor(m[0]);
+      if (!target) continue;
+      const end = m.index + m[0].length;
+      appendHighlighted(node, str, pos, m.index, ranges);
+      const link = el("a", "xref");
+      link.href = "#" + target;
+      appendHighlighted(link, str, m.index, end, ranges);
+      node.append(link);
+      pos = end;
+    }
+    appendHighlighted(node, str, pos, str.length, ranges);
+  }
+
+  function renderEntry(entry, found) {
+    const rule = entry.rule;
+    entry.cite.textContent = "";
+    appendHighlighted(entry.cite, rule.citation, 0, rule.citation.length, found ? found.citation : []);
+    if (entry.title) {
+      entry.title.textContent = "";
+      appendHighlighted(entry.title, rule.title, 0, rule.title.length, found ? found.title : []);
+    }
+    renderText(entry.text, rule.text, found ? found.text : []);
+  }
+
+  for (const [node, str] of pendingText) renderText(node, str, []);
+
+  function applySearch() {
+    const query = searchBox.value;
+    const words = wordsOf(query);
+    let shown = 0;
+
+    for (const entry of entries) {
+      const found = words.length ? matchRule(entry.rule, words) : { citation: [], title: [], text: [] };
+      entry.box.hidden = !found;
+      if (found) {
+        shown++;
+        renderEntry(entry, found);
+      }
+    }
+    for (const group of groups) {
+      group.box.hidden = !group.entries.some((e) => !e.box.hidden);
+    }
+
+    // Results are rules only, so every passage is hidden while searching.
+    preamble.hidden = words.length > 0 || preambleParts.length === 0;
+    for (const node of passageNodes) node.hidden = words.length > 0;
+    if (!words.length) {
+      statusLine.textContent = entries.length + " rules";
+    } else if (shown === 1) {
+      statusLine.textContent = "1 of " + entries.length + " rules matches";
+    } else {
+      statusLine.textContent = shown + " of " + entries.length + " rules match";
+    }
+    emptyLine.hidden = shown > 0;
+    if (shown === 0) emptyLine.textContent = "No rules match “" + query.trim() + "”.";
+  }
+
+  searchBox.addEventListener("input", applySearch);
+  searchBox.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      searchBox.value = "";
+      applySearch();
+    } else if (event.key === "Enter") {
+      searchBox.blur(); // closes the iPhone keyboard so the results are visible
+    }
+  });
+
+  // ---------- Citation links ----------
+
+  function flash(node) {
+    node.classList.remove("flash");
+    void node.offsetWidth; // restart the animation if it is already running
+    node.classList.add("flash");
+  }
+
+  document.addEventListener("animationend", (event) => {
+    event.target.classList.remove("flash");
+  });
+
+  // Tapping a citation follows the link as normal. If the current search hides
+  // the target, the search is cleared first so the target can be shown.
+  // Listens on the whole main area so links in the Preamble work too.
+  content.addEventListener("click", (event) => {
+    const link = event.target.closest("a.xref");
+    if (!link) return;
+    const target = document.getElementById(link.getAttribute("href").slice(1));
+    if (!target) return;
+    if (target.closest("[hidden]")) {
+      searchBox.value = "";
+      applySearch();
+    }
+    flash(target);
+  });
+
+  // Keep the scroll offset equal to the real header height, so targets land
+  // just below the search bar instead of underneath it.
+  function updateBarHeight() {
+    document.documentElement.style.setProperty("--bar-height", bar.offsetHeight + "px");
+  }
+  updateBarHeight();
+  if ("ResizeObserver" in window) new ResizeObserver(updateBarHeight).observe(bar);
+  else window.addEventListener("resize", updateBarHeight);
+
+  applySearch();
+})();
+</script>
+</body>
+</html>

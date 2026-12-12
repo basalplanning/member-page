@@ -1,0 +1,11 @@
+{
+  "name": "Agent Social Club",
+  "short_name": "Agent Social Club",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f3d34",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

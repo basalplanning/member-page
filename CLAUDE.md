@@ -9,7 +9,7 @@ The project owner specifies and reviews. Claude writes the code.
 - `index.html`: the page. It reads its data from `rules.js` and does not load `rules.json` directly.
 - `rules.json`: the constitution as structured data. A separate tool called rulebook generates it. Never edit it here. If the data looks wrong, report it so it can be fixed in rulebook.
 - `rules.js`: the same data in a form the page can load when opened from disk. `make_rules_js.py` generates it from `rules.json`. Never edit it by hand.
-- `constitution_v0.3.md`: a read-only reference copy of the constitution. Do not edit it.
+- `constitution_v0.4.md`: a read-only reference copy of the constitution. Do not edit it.
 - `manifest.webmanifest` and `apple-touch-icon.png`: home-screen web app settings and icon. `make_icon.py` draws the icon.
 
 ## Commands

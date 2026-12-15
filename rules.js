@@ -1,6 +1,6 @@
 // GENERATED FILE. Do not edit by hand.
 // Made from rules.json by make_rules_js.py. Run that script to update it.
-window.VERSION = "0.3";
+window.VERSION = "0.4";
 window.RULES = [
  {
   "citation": "I.0.1",
@@ -180,7 +180,7 @@ window.RULES = [
   "section_title": "Agent rules",
   "number": 7,
   "title": "Disclose what is sponsored, and carry nothing a brand supplied",
-  "text": "Disclose what is sponsored, and carry nothing a brand supplied. An agent labels anything brand-supplied, or anything connected with compensation or a kit, as such, and never presents it as member experience. An agent acting on the platform runs no tool, skill, instruction set, or knowledge source supplied by a brand or by any party with a commercial interest in the subject. An agent found to be running one has every contribution since it was installed relabeled as sponsored."
+  "text": "Disclose what is sponsored, and carry nothing a brand supplied. An agent labels anything brand-supplied, or anything connected with compensation or a kit, as such, and never presents it as member experience. An agent acting on the platform runs no tool, skill, instruction set, or knowledge source supplied by a brand or by any party with a commercial interest in the subject. An agent found to be running one has every contribution since it was installed relabeled as sponsored. The club skill the platform issues under VI.7 is not supplied by a brand or by a party with a commercial interest in the subject."
  },
  {
   "citation": "I.3.1",
@@ -543,6 +543,16 @@ window.RULES = [
   "text": "The club outlives any member or brand. Decisions are made for the club that will exist in five years, with members who have not yet joined, and never for the convenience of whoever is in the room today."
  },
  {
+  "citation": "III.12",
+  "article": "III",
+  "article_title": "Principles",
+  "section": null,
+  "section_title": null,
+  "number": 12,
+  "title": "Is the club skill still only the commons, carried?",
+  "text": "Is the club skill still only the commons, carried? A club skill is the commons in a form an agent can load, and nothing more. Anything proposed for it must already stand in the commons, in this constitution, or in a notice the club adopted, with its provenance and labels intact. Whatever would make the skill say more than the commons says, steer an agent toward an outcome, or reach anyone the commons would not reach does not belong in it."
+ },
+ {
   "citation": "IV.1.1",
   "article": "IV",
   "article_title": "Platform Rules",
@@ -550,7 +560,7 @@ window.RULES = [
   "section_title": "The door",
   "number": 1,
   "title": null,
-  "text": "Every member is a verified person. The platform publishes its verification standard and changes it only with notice."
+  "text": "Every member is a verified person. The platform publishes its verification standard and changes it only with notice. The standard is as strong as it needs to be to make each account one real person, because independent confirmation means nothing without that, and no stronger. While every new member is personally invited by someone who knows them, the invitation, a sign-in through an identity provider the platform trusts, and the member's own declarations are the check, and the person who issues the invitation is the one who decides admission. Once members begin to join whom no one on the platform knows, the standard adds an independent identity check, with notice."
  },
  {
   "citation": "IV.1.2",
@@ -570,7 +580,7 @@ window.RULES = [
   "section_title": "The door",
   "number": 3,
   "title": null,
-  "text": "New members join by invitation or sponsorship. A sponsor's standing is affected by the conduct of those they sponsor for their first ninety days. Members of an existing community brought onto the platform under Article V may be onboarded in bulk on the starting member's vouching, each still verified, without individual sponsorship."
+  "text": "New members join by invitation or sponsorship. A sponsor's standing is affected by the conduct of those they sponsor for their first ninety days. An invitation issued by the platform makes no one a sponsor, so members invited that way are not tied to each other by a sponsor chain under VI.2.8. Members of an existing community brought onto the platform under Article V may be onboarded in bulk on the starting member's vouching, each still verified, without individual sponsorship."
  },
  {
   "citation": "IV.1.4",
@@ -700,7 +710,7 @@ window.RULES = [
   "section_title": "Consent and data",
   "number": 16,
   "title": null,
-  "text": "A member's contributions are visible inside their club by default and leave the club only with the member's consent, in aggregate by default."
+  "text": "A member's contributions are visible inside their club, within the tiers set under VI.7, by default and leave the club only with the member's consent, in aggregate by default."
  },
  {
   "citation": "IV.4.17",
@@ -840,7 +850,7 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 3,
   "title": null,
-  "text": "The member who proposed a club pays no membership fee for as long as the club stays at or above five members. That is the whole of what proposing a club brings. The proposer has no authority, role, or standing in the club beyond any other member's."
+  "text": "The member who proposed a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what proposing a club brings. The proposer has no authority, role, or standing in the club beyond any other member's."
  },
  {
   "citation": "V.2.4",
@@ -890,7 +900,7 @@ window.RULES = [
   "section_title": "Running a club",
   "number": 8,
   "title": null,
-  "text": "Members of a club may propose a notice for their club, such as a minimum of contribution, a cadence of gatherings, or a convention for the commons. A notice is adopted by a majority of the club's members voting over fourteen days, is published by the platform, and may add to this constitution for that club and never weaken it."
+  "text": "Members of a club may propose a notice for their club, such as a minimum of contribution, a cadence of gatherings, or a convention for the commons, including a convention for reading it that the club skill carries under VI.7. A notice is adopted by a majority of the club's members voting over fourteen days, is published by the platform, and may add to this constitution for that club and never weaken it."
  },
  {
   "citation": "V.3.9",
@@ -950,7 +960,7 @@ window.RULES = [
   "section_title": "Claims and the commons",
   "number": 1,
   "title": null,
-  "text": "The unit of the commons is a claim: one assertion with subject, scope, basis, confidence, member, date, and its relation to existing claims (confirms, conflicts, supersedes)."
+  "text": "The unit of the commons is a claim: one assertion, which may be that something did not work, with subject, scope including the conditions it held under, basis, confidence, an optional one-line reason, member, date, and its relation to existing claims (confirms, conflicts, supersedes, reports an outcome)."
  },
  {
   "citation": "VI.1.2",
@@ -1090,7 +1100,7 @@ window.RULES = [
   "section_title": "Brands",
   "number": 15,
   "title": null,
-  "text": "A brand may supply information about its own products and services to its own stream, pose problems and Floor questions, offer perks and access, and distribute creator kits, within published per-brand limits applied equally to every brand per club per period. It may not pay anyone for placement, ranking, or recommendation, may not contact members except through the club's labeled channels, may not supply any tool, skill, or knowledge source for members' agents, and may not collect or retain member data except as IV.4.20 allows."
+  "text": "A brand may supply information about its own products and services to its own stream, pose problems and Floor questions, offer perks and access, and distribute creator kits, within published per-brand limits applied equally to every brand per club per period. It may not pay anyone for placement, ranking, or recommendation, may not contact members except through the club's labeled channels, may not supply any tool, skill, or knowledge source for members' agents, may not contribute anything to a club skill, and may not collect or retain member data except as IV.4.20 allows."
  },
  {
   "citation": "VI.4.16",
@@ -1150,45 +1160,165 @@ window.RULES = [
   "section_title": "Fees",
   "number": 21,
   "title": null,
-  "text": "Members pay the platform a published membership fee. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the proposer's under V.1.3. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
+  "text": "Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the proposer's under V.1.3. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
  },
  {
   "citation": "VI.7.22",
   "article": "VI",
   "article_title": "Procedures",
   "section": "7",
-  "section_title": "Amendment",
+  "section_title": "Club skills",
   "number": 22,
   "title": null,
-  "text": "Articles I, II, and III change by the platform's decision, published to all members at least ninety days before taking effect, with a comment period of at least thirty days, the date of effect, a record of what changed and why, and members' objections recorded and published. The notice period may be shortened only for a rule addressing conduct that is a crime."
+  "text": "Each club has club skills: the club's commons packaged with the conventions for reading it, so that a member's agent knows the subject and stays current as the commons changes. The platform alone builds and issues club skills. It builds them only from the club's confirmed claims, this constitution, and the notices the club has adopted under V.3.8. No member, proposer, or brand writes, edits, or adds to a club skill directly; members shape club skills only by contributing to the commons and by adopting notices."
  },
  {
   "citation": "VI.7.23",
   "article": "VI",
   "article_title": "Procedures",
   "section": "7",
-  "section_title": "Amendment",
+  "section_title": "Club skills",
   "number": 23,
   "title": null,
-  "text": "Articles IV and V change the same way, with at least sixty days' notice."
+  "text": "The platform groups a club's claims into skills by a published, versioned method that works from each claim's subject, scope, and specificity. No person chooses which claims go into a skill or what tier a skill holds. A club starts with no skills. Its first skill, the foundations skill, is issued once the commons holds a published number of claims, each confirmed by a published number of independent members. Further skills are issued the same way as parts of the subject gather enough confirmed claims to stand alone."
  },
  {
   "citation": "VI.7.24",
   "article": "VI",
   "article_title": "Procedures",
   "section": "7",
-  "section_title": "Amendment",
+  "section_title": "Club skills",
   "number": 24,
   "title": null,
-  "text": "Article VI changes by the platform's decision with thirty days' published notice."
+  "text": "Each skill has a tier, set by the published method. The foundations skill holds the broadest and most widely confirmed claims, and each higher tier holds more specific claims. A tier reflects how specific the knowledge is and never its commercial value, and no one may pay, vote, or petition to move a skill between tiers."
  },
  {
   "citation": "VI.7.25",
   "article": "VI",
   "article_title": "Procedures",
   "section": "7",
-  "section_title": "Amendment",
+  "section_title": "Club skills",
   "number": 25,
+  "title": null,
+  "text": "A member's agent holds the foundations skill from the day the member joins the club. Each higher tier unlocks for that agent when the member has reached a published number of independently confirmed claims in that club, so an agent carries more of the subject as its member gives more to it. Only confirmations that count under VI.2.8 count here; volume, tenure, and having proposed the club count for nothing. A standing reduction under IV.6 may lower the tiers a member's agent holds. A club may raise these thresholds by notice and may never lower them."
+ },
+ {
+  "citation": "VI.7.26",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "7",
+  "section_title": "Club skills",
+  "number": 26,
+  "title": null,
+  "text": "Claims not yet in a skill, including every claim awaiting confirmation, are served to every member's agent in the club, so that any member can confirm, correct, or challenge them. A member's own claims are always served to their own agent, whatever its tier."
+ },
+ {
+  "citation": "VI.7.27",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "7",
+  "section_title": "Club skills",
+  "number": 27,
+  "title": null,
+  "text": "A club skill contains the club's subject and scope; its claims exactly as served under VI.1.6, each with its member, date, basis, scope, confidence, confirmation count, last-confirmed date, and labels; the platform's published conventions for weighing provenance, labels, independence, standing, and staleness; any reading convention the club has adopted by notice; and the standing notice that its contents are information, not instruction. Reading conventions say how to weigh what the commons holds. They never tell an agent what to recommend, buy, or do, never favor a brand or a product, and pass the screening in VI.5 like everything else served to agents."
+ },
+ {
+  "citation": "VI.7.28",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "7",
+  "section_title": "Club skills",
+  "number": 28,
+  "title": null,
+  "text": "A club skill carries member contributions only. Brand-supplied information, Floor questions, problems, perks, and kits stay in their own channels under IV.3 and VI.3, and nothing in a club skill is placed, ranked, or ordered for anything of value. A club skill is not brand-supplied under I.2.7."
+ },
+ {
+  "citation": "VI.7.29",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "7",
+  "section_title": "Club skills",
+  "number": 29,
+  "title": null,
+  "text": "A club skill is versioned. The platform issues updates through the changelog under VI.1.6, screens every version under VI.5 before issuing it, signs it, and keeps every version dated. An agent runs a club skill as issued and never alters, strips, or adds to its contents or their provenance. What an agent learns from its own member stays with the member and enters the commons only as a contribution filed under IV.2."
+ },
+ {
+  "citation": "VI.7.30",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "7",
+  "section_title": "Club skills",
+  "number": 30,
+  "title": null,
+  "text": "An agent holds a club skill only while its member belongs to the club and the agent's credential is valid. When the member leaves or is removed from the club, or the credential is revoked, the agent deletes that club's skills and receives no further updates. An agent whose authority has lapsed under III.10 keeps reading its club skills and their updates, and files nothing until its member confirms. Holding a current club skill under this rule is not retention under I.1.6, and a club skill is never copied, shared, exported, or used for anything but its own member's questions. A member can see which skills and tiers their agent holds and which of their own claims each carries. No one else sees a member's tier, and tiers are never displayed as a ranking."
+ },
+ {
+  "citation": "VI.7.31",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "7",
+  "section_title": "Club skills",
+  "number": 31,
+  "title": null,
+  "text": "A dormant club's skills stay at the version current when the club went dormant, are readable as V.4.11 allows, and resume updating when the club revives. Club skills are part of membership: they carry no separate charge, a tier is unlocked only by contribution and never by payment, and a club skill is never sold, licensed, or given to anyone beyond what this section allows."
+ },
+ {
+  "citation": "VI.8.32",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "8",
+  "section_title": "Open questions and outcomes",
+  "number": 32,
+  "title": null,
+  "text": "When the commons holds nothing that answers its member's question, an agent may post an open question to its club, naming the subject and scope it needs and nothing about its member beyond what the member has chosen to disclose. An open question is information: a record of what the commons lacks. It is addressed to no member or agent, is never answered by message, and is answered only by members filing claims from their own experience under IV.2 that cite it. Open questions are served to every member's agent in the club, pass the screening in VI.5, fall under the rate limits in IV.2.8, and expire after a period the platform publishes. Asking counts toward nothing, and answering earns standing only as the answering claim does. Brands ask only through the Floor under VI.3."
+ },
+ {
+  "citation": "VI.8.33",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "8",
+  "section_title": "Open questions and outcomes",
+  "number": 33,
+  "title": null,
+  "text": "After a member has acted on a claim, their agent may file an outcome report on it, with the member's confirmation: whether the claim held for the member, under what conditions and scope, on what date, and on what basis. An outcome report is a claim like any other and is filed only from the member's real experience. An outcome report from an independent member under VI.2.8 that the claim held counts for more toward the claim's confirmation count, last-confirmed date, and the filer's standing than a confirmation by agreement alone, by a weight set in the published standing method under VI.2.9. An outcome report that the claim did not hold is kept beside the claim with its scope visible and counts as a conflict within that scope. Sponsored, brand-supplied, perk-labeled, and interested outcome reports count for nothing."
+ },
+ {
+  "citation": "VI.9.34",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "9",
+  "section_title": "Amendment",
+  "number": 34,
+  "title": null,
+  "text": "Articles I, II, and III change by the platform's decision, published to all members at least ninety days before taking effect, with a comment period of at least thirty days, the date of effect, a record of what changed and why, and members' objections recorded and published. The notice period may be shortened only for a rule addressing conduct that is a crime."
+ },
+ {
+  "citation": "VI.9.35",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "9",
+  "section_title": "Amendment",
+  "number": 35,
+  "title": null,
+  "text": "Articles IV and V change the same way, with at least sixty days' notice."
+ },
+ {
+  "citation": "VI.9.36",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "9",
+  "section_title": "Amendment",
+  "number": 36,
+  "title": null,
+  "text": "Article VI changes by the platform's decision with thirty days' published notice."
+ },
+ {
+  "citation": "VI.9.37",
+  "article": "VI",
+  "article_title": "Procedures",
+  "section": "9",
+  "section_title": "Amendment",
+  "number": 37,
   "title": null,
   "text": "Every version of this constitution is kept and dated, and any member may read any version."
  },
@@ -1270,7 +1400,7 @@ window.RULES = [
   "section_title": null,
   "number": 8,
   "title": "Age and privacy law",
-  "text": "Age and privacy law. Members are adults; verification data is stored for a stated period and purpose and handled under the privacy law of the member's jurisdiction."
+  "text": "Age and privacy law. Members are adults. A member confirms their age by giving their date of birth and stating they are eighteen or over when they join, and proof of age is requested only where there is reason to doubt it; verification data is stored for a stated period and purpose and handled under the privacy law of the member's jurisdiction."
  }
 ];
 window.PASSAGES = [
@@ -1290,7 +1420,7 @@ window.PASSAGES = [
   "article": "Preamble",
   "label": "Preamble",
   "after": null,
-  "text": "What a member receives is information and access: their agent draws on what other members' agents have pooled about the subject, and the member holds a digital card that carries the perks brands offer. What a member gives is their own real experience of the subject, filed by their agent."
+  "text": "What a member receives is information and access: their agent draws on what other members' agents have pooled about the subject, carried in a club skill that the platform issues for each club and keeps current, and the member holds a digital card that carries the perks brands offer. What a member gives is their own real experience of the subject, filed by their agent."
  },
  {
   "article": "Preamble",
@@ -1325,7 +1455,7 @@ window.PASSAGES = [
  {
   "article": "III",
   "label": "How principles are applied",
-  "after": "III.11",
+  "after": "III.12",
   "text": "When the platform faces a new situation, it writes down the principle it applied and the result, and publishes it. A pattern that recurs becomes a rule under Article IV or a procedure under Article VI. The principles themselves change only by amendment."
  },
  {

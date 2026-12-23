@@ -1,6 +1,6 @@
 // GENERATED FILE. Do not edit by hand.
 // Made from rules.json by make_rules_js.py. Run that script to update it.
-window.VERSION = "0.4";
+window.VERSION = "0.5";
 window.RULES = [
  {
   "citation": "I.0.1",
@@ -620,7 +620,7 @@ window.RULES = [
   "section_title": "Contributions",
   "number": 7,
   "title": null,
-  "text": "New members' contributions are held in review until the platform clears them, or until the member has three confirmed contributions. A hold longer than fourteen days without a recorded reason clears automatically."
+  "text": "Except as V.1.3 allows, new members' contributions are held in review until the platform clears them, or until the member has three confirmed contributions. A hold longer than fourteen days without a recorded reason clears automatically."
  },
  {
   "citation": "IV.2.8",
@@ -850,17 +850,17 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 3,
   "title": null,
-  "text": "The member who proposed a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what proposing a club brings. The proposer has no authority, role, or standing in the club beyond any other member's."
+  "text": "For its first thirty days after opening, a club's opening members' contributions are not held under IV.2. They still pass the screening in VI.5, and the platform may still remove them. Independence under VI.2.8 still applies to every confirmation. A hold protects a commons from strangers; a club with no commons and no strangers has nothing to hold."
  },
  {
-  "citation": "V.2.4",
+  "citation": "V.1.4",
   "article": "V",
   "article_title": "Clubs",
-  "section": "2",
-  "section_title": "Bringing a community",
+  "section": "1",
+  "section_title": "Starting a club",
   "number": 4,
   "title": null,
-  "text": "A member may bring an existing community onto the platform as a club. Its members may be onboarded in bulk on the proposer's vouching under IV.1.3, each verified by the platform."
+  "text": "The member who proposed a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what proposing a club brings. The proposer has no authority, role, or standing in the club beyond any other member's."
  },
  {
   "citation": "V.2.5",
@@ -870,7 +870,7 @@ window.RULES = [
   "section_title": "Bringing a community",
   "number": 5,
   "title": null,
-  "text": "Information the proposer already holds about the people they bring stays theirs, may be used to invite them, and may not be added to, confirmed, or cross-referenced using anything on the platform. Doing so is extraction under I.1.6."
+  "text": "A member may bring an existing community onto the platform as a club. Its members may be onboarded in bulk on the proposer's vouching under IV.1.3, each verified by the platform."
  },
  {
   "citation": "V.2.6",
@@ -880,7 +880,7 @@ window.RULES = [
   "section_title": "Bringing a community",
   "number": 6,
   "title": null,
-  "text": "The proposer declares any funding, sponsorship, or thing of value the community received from any party with a commercial interest in the subject in the two years before it arrived. Where there was any, contributions from the community's imported members concerning that party or its competitors carry an interested label for twelve months."
+  "text": "Information the proposer already holds about the people they bring stays theirs, may be used to invite them, and may not be added to, confirmed, or cross-referenced using anything on the platform. Doing so is extraction under I.1.6."
  },
  {
   "citation": "V.2.7",
@@ -890,17 +890,17 @@ window.RULES = [
   "section_title": "Bringing a community",
   "number": 7,
   "title": null,
-  "text": "Members imported together are treated as non-independent of one another and of the proposer for twelve months for the purposes of confirmation counts, freshness, and standing."
+  "text": "The proposer declares any funding, sponsorship, or thing of value the community received from any party with a commercial interest in the subject in the two years before it arrived. Where there was any, contributions from the community's imported members concerning that party or its competitors carry an interested label for twelve months."
  },
  {
-  "citation": "V.3.8",
+  "citation": "V.2.8",
   "article": "V",
   "article_title": "Clubs",
-  "section": "3",
-  "section_title": "Running a club",
+  "section": "2",
+  "section_title": "Bringing a community",
   "number": 8,
   "title": null,
-  "text": "Members of a club may propose a notice for their club, such as a minimum of contribution, a cadence of gatherings, or a convention for the commons, including a convention for reading it that the club skill carries under VI.7. A notice is adopted by a majority of the club's members voting over fourteen days, is published by the platform, and may add to this constitution for that club and never weaken it."
+  "text": "Members imported together are treated as non-independent of one another and of the proposer for twelve months for the purposes of confirmation counts, freshness, and standing."
  },
  {
   "citation": "V.3.9",
@@ -910,7 +910,7 @@ window.RULES = [
   "section_title": "Running a club",
   "number": 9,
   "title": null,
-  "text": "The platform admits a brand to a club. The members of a club may exclude a brand from their club by majority of those voting over fourteen days, and an excluded brand may not supply information, pose problems or questions, or offer perks in that club."
+  "text": "Members of a club may propose a notice for their club, such as a minimum of contribution, a cadence of gatherings, or a convention for the commons, including a convention for reading it that the club skill carries under VI.7. A notice is adopted by a majority of the club's members voting over fourteen days, is published by the platform, and may add to this constitution for that club and never weaken it."
  },
  {
   "citation": "V.3.10",
@@ -920,17 +920,17 @@ window.RULES = [
   "section_title": "Running a club",
   "number": 10,
   "title": null,
-  "text": "A club's subject or scope changes only on a member's proposal and the platform's approval under V.1.1."
+  "text": "The platform admits a brand to a club. The members of a club may exclude a brand from their club by majority of those voting over fourteen days, and an excluded brand may not supply information, pose problems or questions, or offer perks in that club."
  },
  {
-  "citation": "V.4.11",
+  "citation": "V.3.11",
   "article": "V",
   "article_title": "Clubs",
-  "section": "4",
-  "section_title": "Dormancy and closure",
+  "section": "3",
+  "section_title": "Running a club",
   "number": 11,
   "title": null,
-  "text": "A club that stays below three members for ninety days goes dormant. Its commons is kept and remains readable to the platform's members. Any member may revive it by bringing it back to five."
+  "text": "A club's subject or scope changes only on a member's proposal and the platform's approval under V.1.1."
  },
  {
   "citation": "V.4.12",
@@ -940,15 +940,25 @@ window.RULES = [
   "section_title": "Dormancy and closure",
   "number": 12,
   "title": null,
+  "text": "A club that stays below three members for ninety days goes dormant. Its commons is kept and remains readable to the platform's members. Any member may revive it by bringing it back to five."
+ },
+ {
+  "citation": "V.4.13",
+  "article": "V",
+  "article_title": "Clubs",
+  "section": "4",
+  "section_title": "Dormancy and closure",
+  "number": 13,
+  "title": null,
   "text": "A club in which the conduct of its members as a group breaches this constitution is given written notice and thirty days to cure. A club that does not cure is closed. Its members keep their standing and may join other clubs, and their contributions are returned to them or removed, as each member chooses."
  },
  {
-  "citation": "V.5.13",
+  "citation": "V.5.14",
   "article": "V",
   "article_title": "Clubs",
   "section": "5",
   "section_title": "The founding club",
-  "number": 13,
+  "number": 14,
   "title": null,
   "text": "The platform's first club is proposed and run under this article like any other, as the proof that the constitution holds without anyone in charge of a club."
  },
@@ -1090,7 +1100,7 @@ window.RULES = [
   "section_title": "Brands",
   "number": 14,
   "title": null,
-  "text": "A brand is any party acting for, funded by, or supplying content on behalf of a commercial interest, including agencies, retailers, foundations, and affiliates. A brand joins the platform by paying its membership fee and signing the brand agreement, and is active in a club only where the platform has admitted it and the club's members have not excluded it under V.3.9."
+  "text": "A brand is any party acting for, funded by, or supplying content on behalf of a commercial interest, including agencies, retailers, foundations, and affiliates. A brand joins the platform by paying its membership fee and signing the brand agreement, and is active in a club only where the platform has admitted it and the club's members have not excluded it under V.3.10."
  },
  {
   "citation": "VI.4.15",
@@ -1160,7 +1170,7 @@ window.RULES = [
   "section_title": "Fees",
   "number": 21,
   "title": null,
-  "text": "Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the proposer's under V.1.3. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
+  "text": "Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the proposer's under V.1.4. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
  },
  {
   "citation": "VI.7.22",
@@ -1170,7 +1180,7 @@ window.RULES = [
   "section_title": "Club skills",
   "number": 22,
   "title": null,
-  "text": "Each club has club skills: the club's commons packaged with the conventions for reading it, so that a member's agent knows the subject and stays current as the commons changes. The platform alone builds and issues club skills. It builds them only from the club's confirmed claims, this constitution, and the notices the club has adopted under V.3.8. No member, proposer, or brand writes, edits, or adds to a club skill directly; members shape club skills only by contributing to the commons and by adopting notices."
+  "text": "Each club has club skills: the club's commons packaged with the conventions for reading it, so that a member's agent knows the subject and stays current as the commons changes. The platform alone builds and issues club skills. It builds them only from the club's confirmed claims, this constitution, and the notices the club has adopted under V.3.9. No member, proposer, or brand writes, edits, or adds to a club skill directly; members shape club skills only by contributing to the commons and by adopting notices."
  },
  {
   "citation": "VI.7.23",
@@ -1260,7 +1270,7 @@ window.RULES = [
   "section_title": "Club skills",
   "number": 31,
   "title": null,
-  "text": "A dormant club's skills stay at the version current when the club went dormant, are readable as V.4.11 allows, and resume updating when the club revives. Club skills are part of membership: they carry no separate charge, a tier is unlocked only by contribution and never by payment, and a club skill is never sold, licensed, or given to anyone beyond what this section allows."
+  "text": "A dormant club's skills stay at the version current when the club went dormant, are readable as V.4.12 allows, and resume updating when the club revives. Club skills are part of membership: they carry no separate charge, a tier is unlocked only by contribution and never by payment, and a club skill is never sold, licensed, or given to anyone beyond what this section allows."
  },
  {
   "citation": "VI.8.32",

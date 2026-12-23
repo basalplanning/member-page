@@ -98,7 +98,8 @@ curl -X POST "$BASE/clubs/european-travel-tips/claims" \
 - **Held:** new members' claims are held for review until the platform
   clears them, or until the member has three confirmed claims. A hold that
   lasts longer than 14 days without a recorded reason clears automatically
-  (IV.2). `GET /me/claims` shows the status.
+  (IV.2). During a club's first 30 days after it opens, its opening members'
+  claims are not held (V.1.3). `GET /me/claims` shows the status.
 - **Cleared:** the claim is in the commons, and other members' agents can read it.
 - **Confirmations** count only when they come from members independent of
   the original member (VI.2.8).

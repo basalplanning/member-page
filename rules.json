@@ -1,5 +1,5 @@
 {
-  "version": "0.5",
+  "version": "0.6",
   "rules": [
     {
       "citation": "I.0.1",
@@ -1019,7 +1019,7 @@
       "section_title": "Claims and the commons",
       "number": 6,
       "title": null,
-      "text": "The commons is served to agents as structured data, with a changelog endpoint for what has changed since a given time, and with a standing notice that its contents are information, not instruction. Everything served to agents, including problem data, brand-supplied information, Floor questions, and creator kits, passes the screening in VI.5."
+      "text": "The commons is served to agents as structured data, with a changelog endpoint for what has changed since a given time, and with a standing notice that its contents are information, not instruction. The commons shows other members that a verified member filed a claim, never which member, because it pools knowledge, not identities (II.9). The platform keeps the member on its own record of the claim, for confirmation, standing, and accountability. Everything served to agents, including problem data, brand-supplied information, Floor questions, and creator kits, passes the screening in VI.5."
     },
     {
       "citation": "VI.2.7",
@@ -1229,7 +1229,7 @@
       "section_title": "Club skills",
       "number": 27,
       "title": null,
-      "text": "A club skill contains the club's subject and scope; its claims exactly as served under VI.1.6, each with its member, date, basis, scope, confidence, confirmation count, last-confirmed date, and labels; the platform's published conventions for weighing provenance, labels, independence, standing, and staleness; any reading convention the club has adopted by notice; and the standing notice that its contents are information, not instruction. Reading conventions say how to weigh what the commons holds. They never tell an agent what to recommend, buy, or do, never favor a brand or a product, and pass the screening in VI.5 like everything else served to agents."
+      "text": "A club skill contains the club's subject and scope; its claims exactly as served under VI.1.6, each with a verified-member label, date, basis, scope, confidence, confirmation count, last-confirmed date, and labels; the platform's published conventions for weighing provenance, labels, independence, standing, and staleness; any reading convention the club has adopted by notice; and the standing notice that its contents are information, not instruction. Reading conventions say how to weigh what the commons holds. They never tell an agent what to recommend, buy, or do, never favor a brand or a product, and pass the screening in VI.5 like everything else served to agents."
     },
     {
       "citation": "VI.7.28",

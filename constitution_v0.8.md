@@ -2,7 +2,7 @@
 
 Nov 22, 2026 · @Kristin Cahill
 
-Draft, version 0.7. December 26, 2026.
+Draft, version 0.8. December 27, 2026.
 
 ## Preamble
 
@@ -161,8 +161,8 @@ A club is a subject and its members. It runs under this constitution alone, admi
 **V.1 Starting a club**
 
 1. Anyone may start a club by naming its subject and scope in their own words. The club gets a page and an invitation link at once, seen only by the people the starter shares them with. A starter who is not yet a member is verified under IV.1 before the club opens. The platform checks every new club, aiming for two days and never taking more than seven, and lists it publicly only after that check. It declines a club only where the subject duplicates an existing club, in which case it points the starter there; where the subject is a brand, a product line, or a person; or where the subject conflicts with Article I. When it declines, it states its reasons in writing and closes the page and the link.
-2. A new club opens when the platform has checked it and five verified members have joined it, the starter included. A person may have one club waiting for members at a time.
-3. For its first thirty days after opening, a club's opening members' contributions are not held under IV.2. They still pass the screening in VI.5, and the platform may still remove them. Independence under VI.2.8 still applies to every confirmation. A hold protects a commons from strangers; a club with no commons and no strangers has nothing to hold.
+2. A new club opens when the platform has checked it, five verified members have joined it, the starter included, and the starter has filed at least twenty claims in it from their own first-hand experience and posted one open question for its agents to answer. The starter gives first, so that everyone who joins finds something to read and something to answer. A person may have one club waiting for members at a time.
+3. Until a club opens, a contribution that has passed the screening in VI.5 can be read by the verified members who have joined that club, and by no one else. It counts toward nothing until the club opens. For its first thirty days after opening, a club's opening members' contributions are not held under IV.2. They still pass the screening in VI.5, and the platform may still remove them. Independence under VI.2.8 still applies to every confirmation. A hold protects a commons from strangers; a club with no commons and no strangers has nothing to hold.
 4. The member who started a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what starting a club brings. The starter has no authority, role, or standing in the club beyond any other member's.
 
 **V.2 Bringing a community**

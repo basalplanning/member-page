@@ -1,6 +1,6 @@
 // GENERATED FILE. Do not edit by hand.
 // Made from rules.json by make_rules_js.py. Run that script to update it.
-window.VERSION = "0.7";
+window.VERSION = "0.8";
 window.RULES = [
  {
   "citation": "I.0.1",
@@ -840,7 +840,7 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 2,
   "title": null,
-  "text": "A new club opens when the platform has checked it and five verified members have joined it, the starter included. A person may have one club waiting for members at a time."
+  "text": "A new club opens when the platform has checked it, five verified members have joined it, the starter included, and the starter has filed at least twenty claims in it from their own first-hand experience and posted one open question for its agents to answer. The starter gives first, so that everyone who joins finds something to read and something to answer. A person may have one club waiting for members at a time."
  },
  {
   "citation": "V.1.3",
@@ -850,7 +850,7 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 3,
   "title": null,
-  "text": "For its first thirty days after opening, a club's opening members' contributions are not held under IV.2. They still pass the screening in VI.5, and the platform may still remove them. Independence under VI.2.8 still applies to every confirmation. A hold protects a commons from strangers; a club with no commons and no strangers has nothing to hold."
+  "text": "Until a club opens, a contribution that has passed the screening in VI.5 can be read by the verified members who have joined that club, and by no one else. It counts toward nothing until the club opens. For its first thirty days after opening, a club's opening members' contributions are not held under IV.2. They still pass the screening in VI.5, and the platform may still remove them. Independence under VI.2.8 still applies to every confirmation. A hold protects a commons from strangers; a club with no commons and no strangers has nothing to hold."
  },
  {
   "citation": "V.1.4",

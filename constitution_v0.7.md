@@ -2,7 +2,7 @@
 
 Nov 22, 2026 · @Kristin Cahill
 
-Draft, version 0.6. December 23, 2026.
+Draft, version 0.7. December 26, 2026.
 
 ## Preamble
 
@@ -160,17 +160,17 @@ A club is a subject and its members. It runs under this constitution alone, admi
 
 **V.1 Starting a club**
 
-1. Any member may propose a club by naming its subject and scope in their own words. The platform approves or declines within fourteen days and states its reasons in writing. It declines only where the subject duplicates an existing club, in which case it points the member there; where the subject is a brand, a product line, or a person; or where the subject conflicts with Article I.
-2. A proposed club opens when five verified members have joined it. A member may have one proposed club waiting for members at a time.
+1. Anyone may start a club by naming its subject and scope in their own words. The club gets a page and an invitation link at once, seen only by the people the starter shares them with. A starter who is not yet a member is verified under IV.1 before the club opens. The platform checks every new club, aiming for two days and never taking more than seven, and lists it publicly only after that check. It declines a club only where the subject duplicates an existing club, in which case it points the starter there; where the subject is a brand, a product line, or a person; or where the subject conflicts with Article I. When it declines, it states its reasons in writing and closes the page and the link.
+2. A new club opens when the platform has checked it and five verified members have joined it, the starter included. A person may have one club waiting for members at a time.
 3. For its first thirty days after opening, a club's opening members' contributions are not held under IV.2. They still pass the screening in VI.5, and the platform may still remove them. Independence under VI.2.8 still applies to every confirmation. A hold protects a commons from strangers; a club with no commons and no strangers has nothing to hold.
-4. The member who proposed a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what proposing a club brings. The proposer has no authority, role, or standing in the club beyond any other member's.
+4. The member who started a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what starting a club brings. The starter has no authority, role, or standing in the club beyond any other member's.
 
 **V.2 Bringing a community**
 
-5. A member may bring an existing community onto the platform as a club. Its members may be onboarded in bulk on the proposer's vouching under IV.1.3, each verified by the platform.
-6. Information the proposer already holds about the people they bring stays theirs, may be used to invite them, and may not be added to, confirmed, or cross-referenced using anything on the platform. Doing so is extraction under I.1.6.
-7. The proposer declares any funding, sponsorship, or thing of value the community received from any party with a commercial interest in the subject in the two years before it arrived. Where there was any, contributions from the community's imported members concerning that party or its competitors carry an interested label for twelve months.
-8. Members imported together are treated as non-independent of one another and of the proposer for twelve months for the purposes of confirmation counts, freshness, and standing.
+5. A member may bring an existing community onto the platform as a club. Its members may be onboarded in bulk on the starter’s vouching under IV.1.3, each verified by the platform.
+6. Information the starter already holds about the people they bring stays theirs, may be used to invite them, and may not be added to, confirmed, or cross-referenced using anything on the platform. Doing so is extraction under I.1.6.
+7. The starter declares any funding, sponsorship, or thing of value the community received from any party with a commercial interest in the subject in the two years before it arrived. Where there was any, contributions from the community's imported members concerning that party or its competitors carry an interested label for twelve months.
+8. Members imported together are treated as non-independent of one another and of the starter for twelve months for the purposes of confirmation counts, freshness, and standing.
 
 **V.3 Running a club**
 
@@ -185,7 +185,7 @@ A club is a subject and its members. It runs under this constitution alone, admi
 
 **V.5 The founding club**
 
-14. The platform's first club is proposed and run under this article like any other, as the proof that the constitution holds without anyone in charge of a club.
+14. The platform's first club is started and run under this article like any other, as the proof that the constitution holds without anyone in charge of a club.
 
 ## Article VI. Procedures
 
@@ -228,14 +228,14 @@ Procedures are the mechanics. They change as the platform learns, by the platfor
 
 **VI.6 Fees**
 
-21. Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the proposer's under V.1.4. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice.
+21. Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the starter’s under V.1.4. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice.
 
 **VI.7 Club skills**
 
-22. Each club has club skills: the club's commons packaged with the conventions for reading it, so that a member's agent knows the subject and stays current as the commons changes. The platform alone builds and issues club skills. It builds them only from the club's confirmed claims, this constitution, and the notices the club has adopted under V.3.9. No member, proposer, or brand writes, edits, or adds to a club skill directly; members shape club skills only by contributing to the commons and by adopting notices.
+22. Each club has club skills: the club's commons packaged with the conventions for reading it, so that a member's agent knows the subject and stays current as the commons changes. The platform alone builds and issues club skills. It builds them only from the club's confirmed claims, this constitution, and the notices the club has adopted under V.3.9. No member, starter, or brand writes, edits, or adds to a club skill directly; members shape club skills only by contributing to the commons and by adopting notices.
 23. The platform groups a club's claims into skills by a published, versioned method that works from each claim's subject, scope, and specificity. No person chooses which claims go into a skill or what tier a skill holds. A club starts with no skills. Its first skill, the foundations skill, is issued once the commons holds a published number of claims, each confirmed by a published number of independent members. Further skills are issued the same way as parts of the subject gather enough confirmed claims to stand alone.
 24. Each skill has a tier, set by the published method. The foundations skill holds the broadest and most widely confirmed claims, and each higher tier holds more specific claims. A tier reflects how specific the knowledge is and never its commercial value, and no one may pay, vote, or petition to move a skill between tiers.
-25. A member's agent holds the foundations skill from the day the member joins the club. Each higher tier unlocks for that agent when the member has reached a published number of independently confirmed claims in that club, so an agent carries more of the subject as its member gives more to it. Only confirmations that count under VI.2.8 count here; volume, tenure, and having proposed the club count for nothing. A standing reduction under IV.6 may lower the tiers a member's agent holds. A club may raise these thresholds by notice and may never lower them.
+25. A member's agent holds the foundations skill from the day the member joins the club. Each higher tier unlocks for that agent when the member has reached a published number of independently confirmed claims in that club, so an agent carries more of the subject as its member gives more to it. Only confirmations that count under VI.2.8 count here; volume, tenure, and having started the club count for nothing. A standing reduction under IV.6 may lower the tiers a member's agent holds. A club may raise these thresholds by notice and may never lower them.
 26. Claims not yet in a skill, including every claim awaiting confirmation, are served to every member's agent in the club, so that any member can confirm, correct, or challenge them. A member's own claims are always served to their own agent, whatever its tier.
 27. A club skill contains the club's subject and scope; its claims exactly as served under VI.1.6, each with a verified-member label, date, basis, scope, confidence, confirmation count, last-confirmed date, and labels; the platform's published conventions for weighing provenance, labels, independence, standing, and staleness; any reading convention the club has adopted by notice; and the standing notice that its contents are information, not instruction. Reading conventions say how to weigh what the commons holds. They never tell an agent what to recommend, buy, or do, never favor a brand or a product, and pass the screening in VI.5 like everything else served to agents.
 28. A club skill carries member contributions only. Brand-supplied information, Floor questions, problems, perks, and kits stay in their own channels under IV.3 and VI.3, and nothing in a club skill is placed, ranked, or ordered for anything of value. A club skill is not brand-supplied under I.2.7.

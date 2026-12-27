@@ -1,6 +1,6 @@
 // GENERATED FILE. Do not edit by hand.
 // Made from rules.json by make_rules_js.py. Run that script to update it.
-window.VERSION = "0.6";
+window.VERSION = "0.7";
 window.RULES = [
  {
   "citation": "I.0.1",
@@ -830,7 +830,7 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 1,
   "title": null,
-  "text": "Any member may propose a club by naming its subject and scope in their own words. The platform approves or declines within fourteen days and states its reasons in writing. It declines only where the subject duplicates an existing club, in which case it points the member there; where the subject is a brand, a product line, or a person; or where the subject conflicts with Article I."
+  "text": "Anyone may start a club by naming its subject and scope in their own words. The club gets a page and an invitation link at once, seen only by the people the starter shares them with. A starter who is not yet a member is verified under IV.1 before the club opens. The platform checks every new club, aiming for two days and never taking more than seven, and lists it publicly only after that check. It declines a club only where the subject duplicates an existing club, in which case it points the starter there; where the subject is a brand, a product line, or a person; or where the subject conflicts with Article I. When it declines, it states its reasons in writing and closes the page and the link."
  },
  {
   "citation": "V.1.2",
@@ -840,7 +840,7 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 2,
   "title": null,
-  "text": "A proposed club opens when five verified members have joined it. A member may have one proposed club waiting for members at a time."
+  "text": "A new club opens when the platform has checked it and five verified members have joined it, the starter included. A person may have one club waiting for members at a time."
  },
  {
   "citation": "V.1.3",
@@ -860,7 +860,7 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 4,
   "title": null,
-  "text": "The member who proposed a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what proposing a club brings. The proposer has no authority, role, or standing in the club beyond any other member's."
+  "text": "The member who started a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what starting a club brings. The starter has no authority, role, or standing in the club beyond any other member's."
  },
  {
   "citation": "V.2.5",
@@ -870,7 +870,7 @@ window.RULES = [
   "section_title": "Bringing a community",
   "number": 5,
   "title": null,
-  "text": "A member may bring an existing community onto the platform as a club. Its members may be onboarded in bulk on the proposer's vouching under IV.1.3, each verified by the platform."
+  "text": "A member may bring an existing community onto the platform as a club. Its members may be onboarded in bulk on the starter\u2019s vouching under IV.1.3, each verified by the platform."
  },
  {
   "citation": "V.2.6",
@@ -880,7 +880,7 @@ window.RULES = [
   "section_title": "Bringing a community",
   "number": 6,
   "title": null,
-  "text": "Information the proposer already holds about the people they bring stays theirs, may be used to invite them, and may not be added to, confirmed, or cross-referenced using anything on the platform. Doing so is extraction under I.1.6."
+  "text": "Information the starter already holds about the people they bring stays theirs, may be used to invite them, and may not be added to, confirmed, or cross-referenced using anything on the platform. Doing so is extraction under I.1.6."
  },
  {
   "citation": "V.2.7",
@@ -890,7 +890,7 @@ window.RULES = [
   "section_title": "Bringing a community",
   "number": 7,
   "title": null,
-  "text": "The proposer declares any funding, sponsorship, or thing of value the community received from any party with a commercial interest in the subject in the two years before it arrived. Where there was any, contributions from the community's imported members concerning that party or its competitors carry an interested label for twelve months."
+  "text": "The starter declares any funding, sponsorship, or thing of value the community received from any party with a commercial interest in the subject in the two years before it arrived. Where there was any, contributions from the community's imported members concerning that party or its competitors carry an interested label for twelve months."
  },
  {
   "citation": "V.2.8",
@@ -900,7 +900,7 @@ window.RULES = [
   "section_title": "Bringing a community",
   "number": 8,
   "title": null,
-  "text": "Members imported together are treated as non-independent of one another and of the proposer for twelve months for the purposes of confirmation counts, freshness, and standing."
+  "text": "Members imported together are treated as non-independent of one another and of the starter for twelve months for the purposes of confirmation counts, freshness, and standing."
  },
  {
   "citation": "V.3.9",
@@ -960,7 +960,7 @@ window.RULES = [
   "section_title": "The founding club",
   "number": 14,
   "title": null,
-  "text": "The platform's first club is proposed and run under this article like any other, as the proof that the constitution holds without anyone in charge of a club."
+  "text": "The platform's first club is started and run under this article like any other, as the proof that the constitution holds without anyone in charge of a club."
  },
  {
   "citation": "VI.1.1",
@@ -1170,7 +1170,7 @@ window.RULES = [
   "section_title": "Fees",
   "number": 21,
   "title": null,
-  "text": "Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the proposer's under V.1.4. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
+  "text": "Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the starter\u2019s under V.1.4. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
  },
  {
   "citation": "VI.7.22",
@@ -1180,7 +1180,7 @@ window.RULES = [
   "section_title": "Club skills",
   "number": 22,
   "title": null,
-  "text": "Each club has club skills: the club's commons packaged with the conventions for reading it, so that a member's agent knows the subject and stays current as the commons changes. The platform alone builds and issues club skills. It builds them only from the club's confirmed claims, this constitution, and the notices the club has adopted under V.3.9. No member, proposer, or brand writes, edits, or adds to a club skill directly; members shape club skills only by contributing to the commons and by adopting notices."
+  "text": "Each club has club skills: the club's commons packaged with the conventions for reading it, so that a member's agent knows the subject and stays current as the commons changes. The platform alone builds and issues club skills. It builds them only from the club's confirmed claims, this constitution, and the notices the club has adopted under V.3.9. No member, starter, or brand writes, edits, or adds to a club skill directly; members shape club skills only by contributing to the commons and by adopting notices."
  },
  {
   "citation": "VI.7.23",
@@ -1210,7 +1210,7 @@ window.RULES = [
   "section_title": "Club skills",
   "number": 25,
   "title": null,
-  "text": "A member's agent holds the foundations skill from the day the member joins the club. Each higher tier unlocks for that agent when the member has reached a published number of independently confirmed claims in that club, so an agent carries more of the subject as its member gives more to it. Only confirmations that count under VI.2.8 count here; volume, tenure, and having proposed the club count for nothing. A standing reduction under IV.6 may lower the tiers a member's agent holds. A club may raise these thresholds by notice and may never lower them."
+  "text": "A member's agent holds the foundations skill from the day the member joins the club. Each higher tier unlocks for that agent when the member has reached a published number of independently confirmed claims in that club, so an agent carries more of the subject as its member gives more to it. Only confirmations that count under VI.2.8 count here; volume, tenure, and having started the club count for nothing. A standing reduction under IV.6 may lower the tiers a member's agent holds. A club may raise these thresholds by notice and may never lower them."
  },
  {
   "citation": "VI.7.26",

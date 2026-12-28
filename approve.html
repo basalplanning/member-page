@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://accounts.google.com/gsi/; connect-src https://vnkmkcnrvgvetktulhdz.supabase.co https://accounts.google.com/gsi/; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Approve members</title>
+<link rel="icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&amp;family=Manrope:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="club-pages.css">
+<script src="https://accounts.google.com/gsi/client" async></script>
+<script src="club-pages.js" defer></script>
+<script src="approve.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap wide">
+    <img src="club-logo.svg" alt="Agent Social Club" width="595" height="62">
+    <h1>Approve members</h1>
+  </div>
+</header>
+<main class="wrap wide">
+  <noscript><p>This page needs JavaScript. Turn it on in your browser, then reload.</p></noscript>
+
+  <section id="signin">
+    <p id="signin-text">This page is for platform reviewers.</p>
+    <div id="google"></div>
+  </section>
+
+  <section id="people" hidden>
+    <form id="form" novalidate>
+      <fieldset>
+        <label class="label" for="name">Name</label>
+        <input type="text" id="name" maxlength="80" autocomplete="off">
+        <p class="quiet" style="margin-top:6px">The person sees this name, and so do you. Other members don’t.</p>
+      </fieldset>
+      <fieldset>
+        <label class="label" for="club">Club</label>
+        <select id="club"></select>
+      </fieldset>
+      <fieldset>
+        <legend>How were they checked?</legend>
+        <label class="tick"><input type="radio" name="checked" value="known"> <span>I know them</span></label>
+        <label class="tick"><input type="radio" name="checked" value="id_check"> <span>They passed the ID check</span></label>
+        <div id="id-date" hidden>
+          <label class="label" for="id-checked-on">Date they passed</label>
+          <input type="date" id="id-checked-on">
+        </div>
+      </fieldset>
+      <p class="error" id="form-error" role="alert"></p>
+      <button id="approve" type="submit">Approve and make a link</button>
+    </form>
+
+    <div id="link-box" class="copy" style="margin-top:28px" hidden>
+      <p id="link-text"></p>
+      <code id="link-value"></code>
+      <button type="button" data-copy="link-value">Copy the link</button>
+    </div>
+
+    <p class="error" id="list-error" role="alert" style="margin-top:28px"></p>
+    <div id="lists"></div>
+    <button id="refresh" type="button" class="plain" style="margin-top:28px">Refresh the lists</button>
+  </section>
+</main>
+</body>
+</html>

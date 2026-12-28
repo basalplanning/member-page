@@ -10,6 +10,10 @@ The project owner specifies and reviews. Claude writes the code.
 - `rules.json`: the constitution as structured data. A separate tool called rulebook generates it. Never edit it here. If the data looks wrong, report it so it can be fixed in rulebook.
 - `rules.js`: the same data in a form the page can load when opened from disk. `make_rules_js.py` generates it from `rules.json`. Never edit it by hand.
 - `constitution_v0.8.md`: a read-only reference copy of the constitution. Do not edit it.
+- `join.html` and `join.js`: where an invited person signs in with Google, answers the joining questions and collects their key, and where members replace a lost key.
+- `approve.html` and `approve.js`: where a platform reviewer approves people and stops keys. This repo is public, so the page holds no names or secrets. The club API checks every request.
+- `club-pages.css`, `club-pages.js` and `club-logo.svg`: shared by those two pages.
+- `agents.md`: instructions for members' agents.
 - `manifest.webmanifest` and `apple-touch-icon.png`: home-screen web app settings and icon. `make_icon.py` draws the icon.
 
 ## Commands
@@ -36,7 +40,8 @@ Keep these iPhone details when editing: the search box font stays at 16px or mor
 ## Constraints
 
 - Use plain HTML, CSS and JavaScript only. Do not add build tools, frameworks, package managers or a server.
-- The page must work when index.html is opened directly in a browser.
+- `index.html` must work when it is opened directly in a browser. `join.html` and `approve.html` only work on members.clubsforagents.com, because the club API and Google accept no other site.
+- The security policy at the top of `join.html` and `approve.html` lists every outside address they may use. Add nothing to it without the owner's approval.
 - The page will later be used as a home-screen web app on iPhone. Layout and interaction choices should work on a small touch screen.
 - Hosting for the home-screen version is to be decided. It will need HTTPS, but that is a later step. Do not work on it until the owner asks.
 

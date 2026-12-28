@@ -101,6 +101,7 @@ async function load() {
   if ($("people").hidden) show("people");
   $("list-error").textContent = "";
   if (!$("club").options.length) {
+    $("club").append(new Option("Pick a club", ""));
     for (const c of r.clubs) $("club").append(new Option(c.is_test ? c.name + " (for trying things out)" : c.name, c.slug));
   }
   $("lists").textContent = "";
@@ -148,9 +149,7 @@ $("form").addEventListener("submit", async (e) => {
   });
   $("approve").disabled = false;
   if (r.status !== 201) { $("form-error").textContent = problem(r); return; }
-  const club_ = $("club").value;
   $("form").reset();
-  $("club").value = club_;
   $("id-date").hidden = true;
   await load();
   showLink(`${name} is approved.`, r);

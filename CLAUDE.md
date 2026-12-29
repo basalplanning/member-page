@@ -12,7 +12,8 @@ The project owner specifies and reviews. Claude writes the code.
 - `constitution_v0.9.md`: a read-only reference copy of the constitution. Do not edit it.
 - `join.html` and `join.js`: where an invited person signs in with Google, answers the joining questions and collects their key, and where members replace a lost key.
 - `approve.html` and `approve.js`: where a platform reviewer approves people and stops keys. This repo is public, so the page holds no names or secrets. The club API checks every request.
-- `club-pages.css`, `club-pages.js` and `club-logo.svg`: shared by those two pages.
+- `club-pages.css`, `club-pages.js` and `club-logo.svg`: shared by those two pages and `invite.html`.
+- `invite.html`, `invite.js` and `invite-european-travel-tips.png`: where a member gets a QR code or a message to invite a friend. The code opens the public request page, so it holds nothing private.
 - `agents.md`: instructions for members' agents.
 - `manifest.webmanifest` and `apple-touch-icon.png`: home-screen web app settings and icon. `make_icon.py` draws the icon.
 

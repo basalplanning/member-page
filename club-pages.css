@@ -1,4 +1,4 @@
-/* Shared by join.html and approve.html. Colors and fonts follow the brand
+/* Shared by join.html, approve.html and invite.html. Colors and fonts follow the brand
    book: coral with black text, white, pale coral, Bodoni Moda and Manrope. */
 :root {
   --coral: #f08e80;
@@ -65,6 +65,16 @@ button {
   min-height: 48px;
   cursor: pointer;
 }
+.button {
+  display: inline-block;
+  font-weight: 700;
+  color: #fff;
+  background: #000;
+  border-radius: 4px;
+  padding: 12px 22px;
+  text-decoration: none;
+}
+.invite-card { display: block; width: 260px; max-width: 100%; height: auto; margin: 0 0 18px; }
 button.plain { color: #000; background: #fff; }
 button.small { font-size: 0.93rem; padding: 7px 14px; min-height: 40px; }
 button:disabled { opacity: 0.45; cursor: default; }

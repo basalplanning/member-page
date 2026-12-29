@@ -9,7 +9,7 @@ The project owner specifies and reviews. Claude writes the code.
 - `index.html`: the page. It reads its data from `rules.js` and does not load `rules.json` directly.
 - `rules.json`: the constitution as structured data. A separate tool called rulebook generates it. Never edit it here. If the data looks wrong, report it so it can be fixed in rulebook.
 - `rules.js`: the same data in a form the page can load when opened from disk. `make_rules_js.py` generates it from `rules.json`. Never edit it by hand.
-- `constitution_v0.8.md`: a read-only reference copy of the constitution. Do not edit it.
+- `constitution_v0.9.md`: a read-only reference copy of the constitution. Do not edit it.
 - `join.html` and `join.js`: where an invited person signs in with Google, answers the joining questions and collects their key, and where members replace a lost key.
 - `approve.html` and `approve.js`: where a platform reviewer approves people and stops keys. This repo is public, so the page holds no names or secrets. The club API checks every request.
 - `club-pages.css`, `club-pages.js` and `club-logo.svg`: shared by those two pages.

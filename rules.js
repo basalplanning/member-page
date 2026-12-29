@@ -1,6 +1,6 @@
 // GENERATED FILE. Do not edit by hand.
 // Made from rules.json by make_rules_js.py. Run that script to update it.
-window.VERSION = "0.8";
+window.VERSION = "0.9";
 window.RULES = [
  {
   "citation": "I.0.1",
@@ -860,7 +860,7 @@ window.RULES = [
   "section_title": "Starting a club",
   "number": 4,
   "title": null,
-  "text": "The member who started a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join. That is the whole of what starting a club brings. The starter has no authority, role, or standing in the club beyond any other member's."
+  "text": "The member who started a club pays no membership fee for that club for as long as it stays at or above five members, and pays the published fee for any other club they join, unless VI.6.21 waives it. That is the whole of what starting a club brings. The starter has no authority, role, or standing in the club beyond any other member's."
  },
  {
   "citation": "V.2.5",
@@ -1170,7 +1170,7 @@ window.RULES = [
   "section_title": "Fees",
   "number": 21,
   "title": null,
-  "text": "Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member, and the only waiver is the starter\u2019s under V.1.4. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
+  "text": "Members pay the platform a published membership fee for each club they join. Brands pay the platform a published membership fee by tier. No fee is charged by or paid to any club or member. Only two waivers exist: the starter\u2019s under V.1.4, and one for members who join while the platform is in beta. A beta member never pays a fee for a club they joined during the beta, for as long as they stay in it. The platform publishes the date the beta ends at least thirty days ahead. The fee schedule is attached to the membership and brand agreements, locked for twelve months at a time, and changed only with ninety days' notice."
  },
  {
   "citation": "VI.7.22",

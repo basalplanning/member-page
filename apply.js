@@ -1,6 +1,7 @@
 // Asking to join on one page: apply.html?club=... Signs the person in with
 // Google, takes their answers and sends them to Stripe for the ID check.
 // Coming back later, they sign in again and carry on where they left off.
+// A member of another club only answers two questions.
 "use strict";
 
 const params = new URLSearchParams(location.search);
@@ -14,6 +15,9 @@ const MESSAGES = {
   waiting: ["Thank you. Because you told us about a business connection, we’ll look at that first and email you. You can close this page."],
   approved: ["You’re in. We’ve emailed you a link to collect your key. If you can’t find it, look in your spam folder."],
   declined: ["This request is closed. If you think that’s a mistake, reply to our email or write to the address in our Privacy Policy.", "Privacy Policy", "https://www.clubsforagents.com/privacy"],
+  member_review: ["Thank you. A person reads every request. Once you’re approved, your agent sees the new club with the key you already have. The club doesn’t keep your email address, so come back to this page and sign in to see how it went."],
+  member_declined: ["This request is closed. If you think that’s a mistake, write to the address in our Privacy Policy.", "Privacy Policy", "https://www.clubsforagents.com/privacy"],
+  member_stopped: ["Your key has been stopped, so you can’t join another club at the moment. Write to the address in our Privacy Policy, and we’ll help.", "Privacy Policy", "https://www.clubsforagents.com/privacy"],
   member: ["You’re already a member. If you’ve lost your key, you can make a new one on the joining page.", "Go to the joining page", "join.html"],
   former_member: ["This Google account was used for an earlier membership. Write to the address in our Privacy Policy, and we’ll help.", "Privacy Policy", "https://www.clubsforagents.com/privacy"],
   too_many: ["We’ve reached today’s limit for ID checks. Your answers are saved. Come back to this page tomorrow and sign in to carry on."],
@@ -24,6 +28,7 @@ const sentence = (s) => s[0].toUpperCase() + s.slice(1) + (s.endsWith(".") ? "" 
 const problem = (r) => r.status === 401 ? signedOut : r.error ? sentence(r.error) : "Something went wrong. Try again.";
 
 let polls = 0;
+let member = false; // already in another club, so only two questions
 
 function message([text, label, href], retry) {
   $("message-text").textContent = text;
@@ -49,6 +54,12 @@ function showState(r) {
   if (r.state === "new" || r.state === "unchanged") {
     suggest();
     show("questions");
+  } else if (r.state === "member_new") {
+    member = true;
+    $("member-intro").hidden = false;
+    for (const e of document.querySelectorAll("[data-new]")) e.hidden = true;
+    $("submit").textContent = "Send my request";
+    show("questions");
   } else if (r.state === "id_check") {
     $("title").textContent = "Your ID check";
     $("problem").textContent = r.problem || "";
@@ -69,7 +80,7 @@ function showState(r) {
 }
 
 async function look() {
-  const r = await club("POST", "/apply/look", {});
+  const r = await club("POST", "/apply/look", { club: slug });
   // A hiccup while waiting isn't worth showing. The email comes anyway.
   if (r.status === 0 && polls) return;
   showState(r);
@@ -86,22 +97,28 @@ $("form").addEventListener("submit", async (e) => {
   $("form-error").textContent = "";
   const r = await club("POST", "/apply/submit", {
     club: slug,
-    name: $("name").value,
-    email: $("email").value,
     knows: $("knows").value,
-    heard_from: $("heard").value,
-    birthday: $("birthday").value,
-    over_18: $("over18").checked,
     has_interest: picked ? picked.value === "yes" : undefined,
     interest: $("interest-text").value,
-    accepts_constitution: $("accepts").checked,
-    own_experience: $("experience").checked,
-    own_agent: $("agent").checked,
+    ...(member ? {} : newPerson()),
   });
   $("submit").disabled = false;
   if (r.state) showState(r);
   else $("form-error").textContent = problem(r);
 });
+
+function newPerson() {
+  return {
+    name: $("name").value,
+    email: $("email").value,
+    heard_from: $("heard").value,
+    birthday: $("birthday").value,
+    over_18: $("over18").checked,
+    accepts_constitution: $("accepts").checked,
+    own_experience: $("experience").checked,
+    own_agent: $("agent").checked,
+  };
+}
 
 $("change").addEventListener("click", () => {
   $("title").textContent = "Change your answers";

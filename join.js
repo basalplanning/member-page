@@ -12,7 +12,7 @@ const MESSAGES = {
   cancelled: "This invitation is no longer open. If you think that’s a mistake, ask the person who sent it.",
   declined: "This invitation is closed, so there’s no key to collect. If you think that’s a mistake, tell the person who invited you.",
   waiting: "Thank you. The person who invited you will look at your answer about a business connection. If it’s all right, they’ll tell you to open this same link again.",
-  account_in_use: "This Google account has already been used for a membership. If it’s yours, the key you have still works, and you can replace it at members.clubsforagents.com/join.html.",
+  account_in_use: "This Google account has already been used for a membership. If it’s yours, the key you have still works, and you can replace it at members.clubsforagents.com/join.html. To join another club, press Request an Invitation on that club’s page.",
   wrong_account: "You started joining with a different Google account. Reload this page and sign in with that one.",
   not_member: "This Google account isn’t connected to a membership. Try another account, or ask the person who invited you for help.",
   stopped: "Your key has been stopped, so you can’t make a new one here. Ask the person who invited you about it.",

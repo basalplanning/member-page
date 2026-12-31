@@ -132,6 +132,19 @@ async function load() {
       decide("Decline", a, "decline", "Press again to decline"),
     ])), "They asked to join on the request page. You also get an email about each one, and they get an email with your answer.");
 
+  const again = (r.requests || []).filter((q) => q.status === "review");
+  list("Members asking to join another club", again.map((q) =>
+    person(q.name, [
+      `Would like to join ${q.club}. Asked on ${day(q.created_at)}.`,
+      q.declared_interest ? `Business connection: “${q.declared_interest}”` : "",
+      `Knows first-hand: “${q.knows}”`,
+    ], [
+      q.declared_interest
+        ? action("Not a business interest, let them in", `/admin/requests/${q.id}/clear-interest`, null, "Press again to let them in")
+        : action("Approve", `/admin/requests/${q.id}/approve`, null, "Press again to approve"),
+      action("Decline", `/admin/requests/${q.id}/decline`, null, "Press again to decline"),
+    ])), "They’re already verified and keep the same key. The club doesn’t email them, so tell them yourself. If they do have a business interest, leave them here or decline.");
+
   list("Hasn’t finished the ID check", asked("id_check").map((a) =>
     person(a.name, [`${a.club}. Asked on ${day(a.created_at)}. Email: ${a.email}`], [
       decide("Decline", a, "decline", "Press again to decline"),
@@ -157,7 +170,8 @@ async function load() {
   list("Members", r.members.filter((m) => !m.is_test).map(memberRow));
   list("Test members", r.members.filter((m) => m.is_test).map(memberRow));
 
-  list("Closed in the last 30 days", [...inState("declined", "cancelled"), ...asked("declined").map((a) => ({ ...a, state: "declined" }))].map((i) =>
+  list("Closed in the last 30 days", [...inState("declined", "cancelled"), ...asked("declined").map((a) => ({ ...a, state: "declined" })),
+    ...(r.requests || []).filter((q) => q.status === "declined").map((q) => ({ ...q, name: `${q.name}, for ${q.club}`, state: "declined" }))].map((i) =>
     person(i.name, [i.state === "cancelled" ? `Cancelled on ${day(i.closed_at)}.`
       : `Declined on ${day(i.closed_at)}${i.decline_reason === "under 18" ? ". Under 18" : ""}.`], [])));
 }

@@ -7,7 +7,7 @@ let invitation = null;
 
 const MESSAGES = {
   not_found: "This link doesn’t work. Check that you opened the whole link. If someone sent you a newer one, use that instead.",
-  expired: "This link has expired. Ask the person who invited you for a new one.",
+  expired: "This link has expired. Ask the person who invited you for a new one, or reply to the email it came in.",
   used: "This link has already been used. If you used it and lost your key, sign in to make a new one.",
   cancelled: "This invitation is no longer open. If you think that’s a mistake, ask the person who sent it.",
   declined: "This invitation is closed, so there’s no key to collect. If you think that’s a mistake, tell the person who invited you.",
@@ -32,7 +32,7 @@ function finished(r) {
     $("title").textContent = r.state === "joined" ? "Welcome to the club" : "Your new key";
     $("key-text").textContent = r.state === "joined"
       ? `${r.name}, you’re now a member of ${r.club}. This is your personal key.`
-      : "Your old key no longer works. In Claude, remove the Agent Social Club connector and add it again with this key.";
+      : "Your old key no longer works. In your AI app, remove the Agent Social Club connector and add it again with this key.";
     $("key-value").textContent = r.key;
     show("key");
     $("setup").hidden = false;

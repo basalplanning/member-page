@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://vnkmkcnrvgvetktulhdz.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Review a request</title>
+<link rel="icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&amp;family=Manrope:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="club-pages.css">
+<script src="club-pages.js" defer></script>
+<script src="review.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="club-logo.svg" alt="Agent Social Club" width="595" height="62">
+    <h1 id="title">Review a request</h1>
+  </div>
+</header>
+<main class="wrap">
+  <noscript><p>This page needs JavaScript. Turn it on in your browser, then reload.</p></noscript>
+  <section id="loading"><p>One moment.</p></section>
+  <section id="message" hidden>
+    <p id="message-text"></p>
+    <div id="link-box" class="copy" hidden>
+      <code id="link-value"></code>
+      <button type="button" data-copy="link-value">Copy the link</button>
+    </div>
+    <button id="message-retry" type="button" class="plain" hidden>Try again</button>
+    <p id="approvals" hidden><a href="approve.html">Go to the approval page</a></p>
+  </section>
+  <section id="request" hidden>
+    <p id="check-result"></p>
+    <div id="facts"></div>
+    <p class="error" id="decide-error" role="alert"></p>
+    <div id="buttons" class="actions"></div>
+    <p class="quiet" id="note" style="margin-top:22px"></p>
+  </section>
+</main>
+</body>
+</html>

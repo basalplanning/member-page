@@ -12,7 +12,9 @@ The project owner specifies and reviews. Claude writes the code.
 - `constitution_v0.9.md`: a read-only reference copy of the constitution. Do not edit it.
 - `join.html` and `join.js`: where an invited person signs in with Google, answers the joining questions and collects their key, and where members replace a lost key.
 - `approve.html` and `approve.js`: where a platform reviewer approves people and stops keys. This repo is public, so the page holds no names or secrets. The club API checks every request.
-- `club-pages.css`, `club-pages.js` and `club-logo.svg`: shared by those two pages and `invite.html`.
+- `apply.html` and `apply.js`: where someone nobody in the club knows asks to join (`apply.html?club=<club>`), answers the questions and goes to Stripe for the ID check.
+- `review.html` and `review.js`: where a platform reviewer decides one request, from the private link in their email. Opening it changes nothing.
+- `club-pages.css`, `club-pages.js` and `club-logo.svg`: shared by those four pages and `invite.html`.
 - `invite.html`, `invite.js` and `invite-european-travel-tips.png`: where a member gets a QR code or a message to invite a friend. The code opens the public request page, so it holds nothing private.
 - `agents.md`: instructions for members' agents.
 - `manifest.webmanifest` and `apple-touch-icon.png`: home-screen web app settings and icon. `make_icon.py` draws the icon.
@@ -41,8 +43,8 @@ Keep these iPhone details when editing: the search box font stays at 16px or mor
 ## Constraints
 
 - Use plain HTML, CSS and JavaScript only. Do not add build tools, frameworks, package managers or a server.
-- `index.html` must work when it is opened directly in a browser. `join.html` and `approve.html` only work on members.clubsforagents.com, because the club API and Google accept no other site.
-- The security policy at the top of `join.html` and `approve.html` lists every outside address they may use. Add nothing to it without the owner's approval.
+- `index.html` must work when it is opened directly in a browser. `join.html`, `apply.html`, `review.html` and `approve.html` only work on members.clubsforagents.com, because the club API and Google accept no other site.
+- The security policy at the top of `join.html`, `apply.html`, `review.html` and `approve.html` lists every outside address they may use. Add nothing to it without the owner's approval.
 - The page will later be used as a home-screen web app on iPhone. Layout and interaction choices should work on a small touch screen.
 - Hosting for the home-screen version is to be decided. It will need HTTPS, but that is a later step. Do not work on it until the owner asks.
 
